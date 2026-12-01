@@ -1,24 +1,24 @@
 {
   "schema": "zsi.watchtower/claim-review-status-0.9",
-  "generated_at": "2026-11-30T08:10:47+00:00",
+  "generated_at": "2026-12-01T01:55:03+00:00",
   "claims": {
     "ZSI-C-0006": {
       "status": "needs_review",
       "source_id": "SRC-LOBBY-PFG-CURRENT",
-      "detected_at": "2026-11-30T08:10:47+00:00",
-      "event_id": "1d2334e047ff98b4"
+      "detected_at": "2026-12-01T01:55:03+00:00",
+      "event_id": "9624098e00dafc9f"
     },
     "ZSI-C-0025": {
       "status": "needs_review",
       "source_id": "SRC-LOBBY-PFG-CURRENT",
-      "detected_at": "2026-11-30T08:10:47+00:00",
-      "event_id": "1d2334e047ff98b4"
+      "detected_at": "2026-12-01T01:55:03+00:00",
+      "event_id": "9624098e00dafc9f"
     },
     "ZSI-C-0015": {
       "status": "needs_review",
       "source_id": "SRC-LOBBY-PFG-FY2024",
-      "detected_at": "2026-11-28T07:42:31+00:00",
-      "event_id": "c029b8f652b579db"
+      "detected_at": "2026-12-01T01:55:03+00:00",
+      "event_id": "6f47533865de238d"
     },
     "ZSI-C-0018": {
       "status": "needs_review",

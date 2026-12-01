@@ -34,7 +34,6 @@ Version des Registereintrags
 Version des Registereintrags
 Version des Registereintrags
 Version des Registereintrags
-Version des Registereintrags
 Navigation für den Seiteninhalt
 PFG Central Services GmbH & Co.KG
 Beschreibung der Tätigkeit sowie Benennung der Interessen- und Vorhabenbereiche
@@ -235,15 +234,6 @@ Sie können diesen Benachrichtigungsgrund nur ohne Benachrichtigungsintervall sp
 aktive E-Mail-Benachrichtigungen gespeichert haben. Um zu diesem Benachrichtigungsgrund regelmäßig E-Mails zu erhalten, löschen oder bearbeiten Sie bitte zuvor die gespeicherten Benachrichtigungen in der Übersicht unter
 Meine Benachrichtigungen
 .
-Keine Benachrichtigung
-Täglich
-Täglich - bei Änderungen
-Wöchentlich
-Wöchentlich - bei Änderungen
-Monatlich
-Monatlich - bei Änderungen
-Vierteljährlich
-Vierteljährlich - bei Änderungen
 Keine Benachrichtigung
 Täglich
 Täglich - bei Änderungen
