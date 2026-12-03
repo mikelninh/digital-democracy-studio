@@ -371,7 +371,6 @@ Monitoring öffentlicher Meinung
 Untermenüpunkte öffnen
 Untermenüpunkte schließen
 Enthält die aktuelle Seite
-BfR-Verbrauchermonitor
 BfR-Corona-Monitor
 Forschung
 Forschung
