@@ -1,6 +1,6 @@
 {
   "schema": "zsi.watchtower/claim-review-status-0.9",
-  "generated_at": "2026-12-06T07:26:07+00:00",
+  "generated_at": "2026-12-06T20:26:46+00:00",
   "claims": {
     "ZSI-C-0006": {
       "status": "needs_review",
