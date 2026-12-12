@@ -2,6 +2,33 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "7ef4d440f776f856",
+      "source_id": "SRC-LOBBY-PFG-CURRENT",
+      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
+      "detected_at": "2026-12-12T22:03:29+00:00",
+      "claim_ids": [
+        "ZSI-C-0006",
+        "ZSI-C-0025"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -245,11 +245,2 @@",
+        " Vierteljährlich - bei Änderungen",
+        "-Keine Benachrichtigung",
+        "-Täglich",
+        "-Täglich - bei Änderungen",
+        "-Wöchentlich",
+        "-Wöchentlich - bei Änderungen",
+        "-Monatlich",
+        "-Monatlich - bei Änderungen",
+        "-Vierteljährlich",
+        "-Vierteljährlich - bei Änderungen",
+        " Login Benachrichtigungskonto"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "358e21f9f51c6a8a",
       "source_id": "SRC-LOBBY-PFG-FY2024",
       "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
@@ -3649,25 +3676,6 @@
         "+Vierteljährlich - bei Änderungen",
         "+Keine Benachrichtigung",
         " Täglich"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "9f761d7a2df9d5cb",
-      "source_id": "SRC-BFR-KONTRED",
-      "title": "BfR — KontRed",
-      "detected_at": "2026-09-04T20:43:59+00:00",
-      "claim_ids": [
-        "ZSI-C-0007",
-        "ZSI-C-0008"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -172,3 +172,2 @@",
-        " Angereicherte Lebensmittel",
-        "-Diätetische Lebensmittel",
-        " Nahrungsergänzungsmittel"
       ],
       "review_status": "needs_review"
     }
