@@ -2,6 +2,89 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "358e21f9f51c6a8a",
+      "source_id": "SRC-LOBBY-PFG-FY2024",
+      "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
+      "detected_at": "2026-12-12T05:49:57+00:00",
+      "claim_ids": [
+        "ZSI-C-0015"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -220,11 +220,2 @@",
+        " Vierteljährlich - bei Änderungen",
+        "-Keine Benachrichtigung",
+        "-Täglich",
+        "-Täglich - bei Änderungen",
+        "-Wöchentlich",
+        "-Wöchentlich - bei Änderungen",
+        "-Monatlich",
+        "-Monatlich - bei Änderungen",
+        "-Vierteljährlich",
+        "-Vierteljährlich - bei Änderungen",
+        " Login Benachrichtigungskonto"
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "event_id": "010504c8e5774c45",
+      "source_id": "SRC-LOBBY-PFG-CURRENT",
+      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
+      "detected_at": "2026-12-12T05:49:57+00:00",
+      "claim_ids": [
+        "ZSI-C-0006",
+        "ZSI-C-0025"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -245,2 +245,11 @@",
+        " Vierteljährlich - bei Änderungen",
+        "+Keine Benachrichtigung",
+        "+Täglich",
+        "+Täglich - bei Änderungen",
+        "+Wöchentlich",
+        "+Wöchentlich - bei Änderungen",
+        "+Monatlich",
+        "+Monatlich - bei Änderungen",
+        "+Vierteljährlich",
+        "+Vierteljährlich - bei Änderungen",
+        " Login Benachrichtigungskonto"
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "event_id": "91706953a981c9a4",
+      "source_id": "SRC-LIVESTOCK-DIALOG",
+      "title": "Tönnies Livestock — Landwirtschaft im Dialog",
+      "detected_at": "2026-12-12T05:49:57+00:00",
+      "claim_ids": [
+        "ZSI-C-0001",
+        "ZSI-C-0002"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -40,11 +40,8 @@",
+        " Du findest uns auf den großen Agrarmessen, wo wir Dich gerne an unserem Stand begrüßen und zum regen Austausch einladen. Für Feedback zu unserem Service und Fachvorträgen sind wir immer dankbar – denn nur so können wir uns noch besser für Dich und unsere Branche einsetzen.",
+        "-Dutch Pork & Poultry Expo",
+        "+AGRAR Unternehmertage",
+        " ,",
+        "-14.10.+15.10.2026, Hardenberg, NL",
+        "+01.02. – 04.02.2028, Münster",
+        " EuroTier",
+        " ,",
+        "-10.11.-13.11.2026, Hannover",
+        "-Agromek",
+        "-,",
+        "-24.11. – 27.11.2026, Herning, DK",
+        "+14.11.-17.11.2028, Hannover",
+        " © 2026 Tönnies Livestock"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "c69800c3634eacf0",
       "source_id": "SRC-LOBBY-PFG-FY2024",
       "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
@@ -3585,97 +3668,6 @@
         " Angereicherte Lebensmittel",
         "-Diätetische Lebensmittel",
         " Nahrungsergänzungsmittel"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "cd6805e519f7d864",
-      "source_id": "SRC-LOBBY-PFG-FY2024",
-      "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
-      "detected_at": "2026-09-04T11:14:41+00:00",
-      "claim_ids": [
-        "ZSI-C-0015"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -213,3 +213,2 @@",
-        " Keine Benachrichtigung",
-        "-Keine Benachrichtigung",
-        " Täglich",
-        "@@ -217,11 +216,4 @@",
-        " Wöchentlich",
-        "-Täglich",
-        " Wöchentlich - bei Änderungen",
-        "-Täglich - bei Änderungen",
-        " Monatlich",
-        "-Wöchentlich",
-        "-Monatlich - bei Änderungen",
-        "-Wöchentlich - bei Änderungen",
-        "-Vierteljährlich",
-        "-Vierteljährlich - bei Änderungen",
-        " Monatlich - bei Änderungen"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "29f27a7e940e1ab6",
-      "source_id": "SRC-LOBBY-PFG-CURRENT",
-      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
-      "detected_at": "2026-09-04T11:14:41+00:00",
-      "claim_ids": [
-        "ZSI-C-0006",
-        "ZSI-C-0025"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -238,3 +238,2 @@",
-        " Keine Benachrichtigung",
-        "-Keine Benachrichtigung",
-        " Täglich",
-        "@@ -242,11 +241,4 @@",
-        " Wöchentlich",
-        "-Täglich",
-        " Wöchentlich - bei Änderungen",
-        "-Täglich - bei Änderungen",
-        " Monatlich",
-        "-Wöchentlich",
-        "-Monatlich - bei Änderungen",
-        "-Wöchentlich - bei Änderungen",
-        "-Vierteljährlich",
-        "-Vierteljährlich - bei Änderungen",
-        " Monatlich - bei Änderungen"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "49f74832b45337d1",
-      "source_id": "SRC-LOBBY-PFG-FY2024",
-      "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
-      "detected_at": "2026-09-04T04:28:50+00:00",
-      "claim_ids": [
-        "ZSI-C-0015"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -213,2 +213,3 @@",
-        " Keine Benachrichtigung",
-        "+Keine Benachrichtigung",
-        " Täglich",
-        "@@ -216,4 +217,11 @@",
-        " Wöchentlich",
-        "+Täglich",
-        " Wöchentlich - bei Änderungen",
-        "+Täglich - bei Änderungen",
-        " Monatlich",
-        "+Wöchentlich",
-        "+Monatlich - bei Änderungen",
-        "+Wöchentlich - bei Änderungen",
-        "+Vierteljährlich",
-        "+Vierteljährlich - bei Änderungen",
-        " Monatlich - bei Änderungen"
       ],
       "review_status": "needs_review"
     }
