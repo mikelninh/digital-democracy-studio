@@ -235,19 +235,29 @@ aktive E-Mail-Benachrichtigungen gespeichert haben. Um zu diesem Benachrichtigun
 Meine Benachrichtigungen
 .
 Keine Benachrichtigung
+Keine Benachrichtigung
+Täglich
 Täglich
 Täglich - bei Änderungen
-Keine Benachrichtigung
+Täglich - bei Änderungen
 Wöchentlich
-Täglich
+Wöchentlich
+Wöchentlich - bei Änderungen
 Wöchentlich - bei Änderungen
 Monatlich
-Wöchentlich
+Monatlich
 Monatlich - bei Änderungen
-Wöchentlich - bei Änderungen
+Monatlich - bei Änderungen
 Vierteljährlich
-Monatlich
+Vierteljährlich
 Vierteljährlich - bei Änderungen
+Vierteljährlich - bei Änderungen
+Keine Benachrichtigung
+Täglich
+Täglich - bei Änderungen
+Wöchentlich
+Wöchentlich - bei Änderungen
+Monatlich
 Monatlich - bei Änderungen
 Vierteljährlich
 Vierteljährlich - bei Änderungen
