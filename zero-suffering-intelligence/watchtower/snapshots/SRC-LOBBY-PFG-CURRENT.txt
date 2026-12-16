@@ -237,9 +237,17 @@ Meine Benachrichtigungen
 Keine Benachrichtigung
 Täglich
 Täglich - bei Änderungen
+Keine Benachrichtigung
 Wöchentlich
+Täglich
 Wöchentlich - bei Änderungen
 Monatlich
+Wöchentlich
+Monatlich - bei Änderungen
+Wöchentlich - bei Änderungen
+Vierteljährlich
+Monatlich
+Vierteljährlich - bei Änderungen
 Monatlich - bei Änderungen
 Vierteljährlich
 Vierteljährlich - bei Änderungen
