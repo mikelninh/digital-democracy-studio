@@ -2,6 +2,33 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "4724d354f61190dc",
+      "source_id": "SRC-LOBBY-PFG-CURRENT",
+      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
+      "detected_at": "2026-12-20T17:17:10+00:00",
+      "claim_ids": [
+        "ZSI-C-0006",
+        "ZSI-C-0025"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -254,11 +254,2 @@",
+        " Vierteljährlich - bei Änderungen",
+        "-Keine Benachrichtigung",
+        "-Täglich",
+        "-Täglich - bei Änderungen",
+        "-Wöchentlich",
+        "-Wöchentlich - bei Änderungen",
+        "-Monatlich",
+        "-Monatlich - bei Änderungen",
+        "-Vierteljährlich",
+        "-Vierteljährlich - bei Änderungen",
+        " Login Benachrichtigungskonto"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "4ab5a0e67f6fb7b2",
       "source_id": "SRC-LOBBY-PFG-CURRENT",
       "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
@@ -3681,26 +3708,6 @@
         "-Weitere detaillierte Informationen zu unserem Engagement im Bereich Tierwohl finden Sie hier:",
         "-NACHHALTIGKEITSBERICHT 2023",
         " WIESENHOF Privathof Geflügel"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "f1f57b398ecdfa88",
-      "source_id": "SRC-BKART-VION",
-      "title": "Bundeskartellamt — Vion/Tönnies decision",
-      "detected_at": "2026-09-10T11:15:44+00:00",
-      "claim_ids": [
-        "ZSI-C-0016",
-        "ZSI-C-0017"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -184,3 +184,3 @@",
-        " Abfrage",
-        "-Auskunft",
-        "+Selbstauskunft",
-        " Löschung"
       ],
       "review_status": "needs_review"
     }
