@@ -2,6 +2,42 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "4ab5a0e67f6fb7b2",
+      "source_id": "SRC-LOBBY-PFG-CURRENT",
+      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
+      "detected_at": "2026-12-20T12:05:59+00:00",
+      "claim_ids": [
+        "ZSI-C-0006",
+        "ZSI-C-0025"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -245,2 +245,20 @@",
+        " Vierteljährlich - bei Änderungen",
+        "+Keine Benachrichtigung",
+        "+Täglich",
+        "+Täglich - bei Änderungen",
+        "+Wöchentlich",
+        "+Wöchentlich - bei Änderungen",
+        "+Monatlich",
+        "+Monatlich - bei Änderungen",
+        "+Vierteljährlich",
+        "+Vierteljährlich - bei Änderungen",
+        "+Keine Benachrichtigung",
+        "+Täglich",
+        "+Täglich - bei Änderungen",
+        "+Wöchentlich",
+        "+Wöchentlich - bei Änderungen",
+        "+Monatlich",
+        "+Monatlich - bei Änderungen",
+        "+Vierteljährlich",
+        "+Vierteljährlich - bei Änderungen",
+        " Login Benachrichtigungskonto"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "6d0b44b424e8d819",
       "source_id": "SRC-LOBBY-PFG-FY2024",
       "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
@@ -3665,39 +3701,6 @@
         "-Auskunft",
         "+Selbstauskunft",
         " Löschung"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "f30f233f866fc9cf",
-      "source_id": "SRC-LOBBY-PFG-FY2024",
-      "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
-      "detected_at": "2026-09-08T11:14:57+00:00",
-      "claim_ids": [
-        "ZSI-C-0015"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -213,2 +213,18 @@",
-        " Keine Benachrichtigung",
-        "+Keine Benachrichtigung",
-        "+Täglich",
-        "+Täglich - bei Änderungen",
-        "+Wöchentlich",
-        "+Täglich - bei Änderungen",
-        "+Wöchentlich - bei Änderungen",
-        "+Wöchentlich",
-        "+Monatlich",
-        "+Monatlich - bei Änderungen",
-        "+Vierteljährlich",
-        "+Monatlich",
-        "+Monatlich - bei Änderungen",
-        "+Vierteljährlich - bei Änderungen",
-        "+Vierteljährlich",
-        "+Vierteljährlich - bei Änderungen",
-        "+Keine Benachrichtigung",
-        " Täglich"
       ],
       "review_status": "needs_review"
     }
