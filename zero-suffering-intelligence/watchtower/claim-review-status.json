@@ -1,6 +1,6 @@
 {
   "schema": "zsi.watchtower/claim-review-status-0.9",
-  "generated_at": "2026-12-22T13:55:05+00:00",
+  "generated_at": "2026-12-22T23:00:14+00:00",
   "claims": {
     "ZSI-C-0006": {
       "status": "needs_review",
@@ -17,8 +17,8 @@
     "ZSI-C-0015": {
       "status": "needs_review",
       "source_id": "SRC-LOBBY-PFG-FY2024",
-      "detected_at": "2026-12-22T00:29:23+00:00",
-      "event_id": "6cafddc57e678eb0"
+      "detected_at": "2026-12-22T23:00:14+00:00",
+      "event_id": "d5e0699acc71c633"
     },
     "ZSI-C-0018": {
       "status": "needs_review",
