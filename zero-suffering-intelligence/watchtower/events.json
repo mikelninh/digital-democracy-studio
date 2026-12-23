@@ -2,6 +2,40 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "8bbc5b0375c6cfb6",
+      "source_id": "SRC-LOBBY-PFG-CURRENT",
+      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
+      "detected_at": "2026-12-23T05:55:31+00:00",
+      "claim_ids": [
+        "ZSI-C-0006",
+        "ZSI-C-0025"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -237,18 +237,9 @@",
+        " Keine Benachrichtigung",
+        "-Keine Benachrichtigung",
+        "-Täglich",
+        " Täglich",
+        " Täglich - bei Änderungen",
+        "-Täglich - bei Änderungen",
+        "-Wöchentlich",
+        " Wöchentlich",
+        " Wöchentlich - bei Änderungen",
+        "-Wöchentlich - bei Änderungen",
+        "-Monatlich",
+        " Monatlich",
+        " Monatlich - bei Änderungen",
+        "-Monatlich - bei Änderungen",
+        " Vierteljährlich",
+        "-Vierteljährlich",
+        "-Vierteljährlich - bei Änderungen",
+        " Vierteljährlich - bei Änderungen"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "d5e0699acc71c633",
       "source_id": "SRC-LOBBY-PFG-FY2024",
       "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
@@ -3696,35 +3730,6 @@
         "-Strohwohl",
         "-Gute Haltung",
         " Hof-Rind"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "0859a3f0738ae8e1",
-      "source_id": "SRC-WESTFLEISCH-GROUP",
-      "title": "Westfleisch — Unternehmensgruppe",
-      "detected_at": "2026-09-14T21:47:35+00:00",
-      "claim_ids": [
-        "ZSI-C-0018",
-        "ZSI-C-0019",
-        "ZSI-C-0020",
-        "ZSI-C-0021"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -87,7 +87,2 @@",
-        " ASP Spezial",
-        "-ASP Spezial",
-        "-Für Landwirte",
-        "-Für Viehhandel & Logistik",
-        "-Für Lebensmittel-Handel",
-        "-Für Verbraucher",
-        " Beirat für Kooperationsfragen",
-        "@@ -395,3 +390,2 @@",
-        " Info für Landwirte",
-        "-ASP Spezial",
-        " Impressum"
       ],
       "review_status": "needs_review"
     }
