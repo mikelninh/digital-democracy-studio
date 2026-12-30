@@ -2,6 +2,28 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "d05ab84e42f5918b",
+      "source_id": "SRC-WESTFLEISCH-GROUP",
+      "title": "Westfleisch — Unternehmensgruppe",
+      "detected_at": "2026-12-30T23:35:13+00:00",
+      "claim_ids": [
+        "ZSI-C-0018",
+        "ZSI-C-0019",
+        "ZSI-C-0020",
+        "ZSI-C-0021"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -15,3 +15,3 @@",
+        " Führungs- und Handlungsleitbild",
+        "-Qualitätspartnerschaften",
+        "+Qualitätspartnerschaft",
+        " Verantwortung"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "8bbc5b0375c6cfb6",
       "source_id": "SRC-LOBBY-PFG-CURRENT",
       "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
@@ -3705,31 +3727,6 @@
         "+Vierteljährlich",
         "+Vierteljährlich - bei Änderungen",
         " Vierteljährlich"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "2d37c7de79c46aa5",
-      "source_id": "SRC-WESTFLEISCH-GROUP",
-      "title": "Westfleisch — Unternehmensgruppe",
-      "detected_at": "2026-09-17T11:38:45+00:00",
-      "claim_ids": [
-        "ZSI-C-0018",
-        "ZSI-C-0019",
-        "ZSI-C-0020",
-        "ZSI-C-0021"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -73,5 +73,5 @@",
-        " Bauernliebe",
-        "+Gute Haltung",
-        "+Strohwohl",
-        " Mehr Tierwohl",
-        "-Strohwohl",
-        "-Gute Haltung",
-        " Hof-Rind"
       ],
       "review_status": "needs_review"
     }
