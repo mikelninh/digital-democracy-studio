@@ -2,6 +2,65 @@
   "schema": "zsi.watchtower/events-0.9",
   "events": [
     {
+      "event_id": "f5fa32954414c5ed",
+      "source_id": "SRC-LOBBY-PFG-FY2024",
+      "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
+      "detected_at": "2026-12-31T23:31:09+00:00",
+      "claim_ids": [
+        "ZSI-C-0015"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -212,3 +212,2 @@",
+        " Keine Benachrichtigung",
+        "-Keine Benachrichtigung",
+        " Täglich",
+        "@@ -216,10 +215,2 @@",
+        " Wöchentlich",
+        "-Wöchentlich - bei Änderungen",
+        "-Monatlich",
+        "-Täglich",
+        "-Monatlich - bei Änderungen",
+        "-Täglich - bei Änderungen",
+        "-Vierteljährlich",
+        "-Wöchentlich",
+        "-Vierteljährlich - bei Änderungen",
+        " Wöchentlich - bei Änderungen"
+      ],
+      "review_status": "needs_review"
+    },
+    {
+      "event_id": "215ecfefd4d69f24",
+      "source_id": "SRC-LOBBY-PFG-CURRENT",
+      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
+      "detected_at": "2026-12-31T23:31:09+00:00",
+      "claim_ids": [
+        "ZSI-C-0006",
+        "ZSI-C-0025"
+      ],
+      "diff": [
+        "--- previous",
+        "+++ current",
+        "@@ -237,3 +237,2 @@",
+        " Keine Benachrichtigung",
+        "-Keine Benachrichtigung",
+        " Täglich",
+        "@@ -241,10 +240,2 @@",
+        " Wöchentlich",
+        "-Wöchentlich - bei Änderungen",
+        "-Monatlich",
+        "-Täglich",
+        "-Monatlich - bei Änderungen",
+        "-Täglich - bei Änderungen",
+        "-Vierteljährlich",
+        "-Wöchentlich",
+        "-Vierteljährlich - bei Änderungen",
+        " Wöchentlich - bei Änderungen"
+      ],
+      "review_status": "needs_review"
+    },
+    {
       "event_id": "69538647698a1268",
       "source_id": "SRC-LOBBY-PFG-FY2024",
       "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
@@ -3656,71 +3715,6 @@
         "-Täglich",
         " Täglich",
         "@@ -218,12 +216,5 @@",
-        " Wöchentlich",
-        "-Täglich - bei Änderungen",
-        "-Wöchentlich - bei Änderungen",
-        "-Wöchentlich",
-        " Wöchentlich - bei Änderungen",
-        " Monatlich",
-        "-Monatlich",
-        " Monatlich - bei Änderungen",
-        "-Monatlich - bei Änderungen",
-        "-Vierteljährlich",
-        "-Vierteljährlich - bei Änderungen",
-        " Vierteljährlich"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "81670e4a335935e6",
-      "source_id": "SRC-LOBBY-PFG-FY2024",
-      "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
-      "detected_at": "2026-09-19T04:34:31+00:00",
-      "claim_ids": [
-        "ZSI-C-0015"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -213,2 +213,4 @@",
-        " Keine Benachrichtigung",
-        "+Keine Benachrichtigung",
-        "+Täglich",
-        " Täglich",
-        "@@ -216,5 +218,12 @@",
-        " Wöchentlich",
-        "+Täglich - bei Änderungen",
-        "+Wöchentlich - bei Änderungen",
-        "+Wöchentlich",
-        " Wöchentlich - bei Änderungen",
-        " Monatlich",
-        "+Monatlich",
-        " Monatlich - bei Änderungen",
-        "+Monatlich - bei Änderungen",
-        "+Vierteljährlich",
-        "+Vierteljährlich - bei Änderungen",
-        " Vierteljährlich"
-      ],
-      "review_status": "needs_review"
-    },
-    {
-      "event_id": "2c329eaea7b20193",
-      "source_id": "SRC-LOBBY-PFG-CURRENT",
-      "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
-      "detected_at": "2026-09-19T04:34:31+00:00",
-      "claim_ids": [
-        "ZSI-C-0006",
-        "ZSI-C-0025"
-      ],
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -238,4 +238,2 @@",
-        " Keine Benachrichtigung",
-        "-Keine Benachrichtigung",
-        "-Täglich",
-        " Täglich",
-        "@@ -243,12 +241,5 @@",
         " Wöchentlich",
         "-Täglich - bei Änderungen",
         "-Wöchentlich - bei Änderungen",
