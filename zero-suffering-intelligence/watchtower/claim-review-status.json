@@ -1,6 +1,6 @@
 {
   "schema": "zsi.watchtower/claim-review-status-0.9",
-  "generated_at": "2026-12-31T23:31:09+00:00",
+  "generated_at": "2027-01-01T06:46:04+00:00",
   "claims": {
     "ZSI-C-0006": {
       "status": "needs_review",
@@ -47,32 +47,32 @@
     "ZSI-C-0007": {
       "status": "needs_review",
       "source_id": "SRC-BFR-KONTRED",
-      "detected_at": "2026-12-05T20:25:25+00:00",
-      "event_id": "32103c9be88f2974"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "56e8dc9883a864cc"
     },
     "ZSI-C-0008": {
       "status": "needs_review",
       "source_id": "SRC-BFR-KONTRED",
-      "detected_at": "2026-12-05T20:25:25+00:00",
-      "event_id": "32103c9be88f2974"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "56e8dc9883a864cc"
     },
     "ZSI-C-0009": {
       "status": "needs_review",
       "source_id": "SRC-PFG-HOME",
-      "detected_at": "2026-11-19T20:30:37+00:00",
-      "event_id": "eee761fc91fb288a"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "718dcdcc70cd8d39"
     },
     "ZSI-C-0010": {
       "status": "needs_review",
       "source_id": "SRC-PFG-HOME",
-      "detected_at": "2026-11-19T20:30:37+00:00",
-      "event_id": "eee761fc91fb288a"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "718dcdcc70cd8d39"
     },
     "ZSI-C-0011": {
       "status": "needs_review",
       "source_id": "SRC-PFG-HOME",
-      "detected_at": "2026-11-19T20:30:37+00:00",
-      "event_id": "eee761fc91fb288a"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "718dcdcc70cd8d39"
     },
     "ZSI-C-0016": {
       "status": "needs_review",
@@ -95,8 +95,8 @@
     "ZSI-C-0012": {
       "status": "needs_review",
       "source_id": "SRC-PFG-ABOUT",
-      "detected_at": "2026-09-25T17:08:00+00:00",
-      "event_id": "36ed98dab3f64a71"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "a390b4b8a956c201"
     },
     "ZSI-C-0022": {
       "status": "needs_review",
@@ -113,26 +113,44 @@
     "ZSI-C-0004": {
       "status": "needs_review",
       "source_id": "SRC-PFG-HISTORY",
-      "detected_at": "2026-09-28T13:49:07+00:00",
-      "event_id": "e3fae084d72f8199"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "65df998c11d90af7"
     },
     "ZSI-C-0005": {
       "status": "needs_review",
       "source_id": "SRC-PFG-HISTORY",
-      "detected_at": "2026-09-28T13:49:07+00:00",
-      "event_id": "e3fae084d72f8199"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "65df998c11d90af7"
     },
     "ZSI-C-0001": {
       "status": "needs_review",
       "source_id": "SRC-LIVESTOCK-DIALOG",
-      "detected_at": "2026-12-12T05:49:57+00:00",
-      "event_id": "91706953a981c9a4"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "70b516917cb5efd8"
     },
     "ZSI-C-0002": {
       "status": "needs_review",
       "source_id": "SRC-LIVESTOCK-DIALOG",
-      "detected_at": "2026-12-12T05:49:57+00:00",
-      "event_id": "91706953a981c9a4"
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "70b516917cb5efd8"
+    },
+    "ZSI-C-0013": {
+      "status": "needs_review",
+      "source_id": "SRC-PFG-RENAME",
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "0d6684902f8ed0e8"
+    },
+    "ZSI-C-0003": {
+      "status": "needs_review",
+      "source_id": "SRC-LIVESTOCK-ABOUT",
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "f226f40e95fcb936"
+    },
+    "ZSI-C-0014": {
+      "status": "needs_review",
+      "source_id": "SRC-LIVESTOCK-ABOUT",
+      "detected_at": "2027-01-01T06:46:04+00:00",
+      "event_id": "f226f40e95fcb936"
     }
   }
 }
