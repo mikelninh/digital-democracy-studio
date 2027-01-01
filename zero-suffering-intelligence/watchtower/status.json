@@ -1,9 +1,9 @@
 {
   "schema": "zsi.watchtower/status-0.9",
-  "generated_at": "2027-01-01T06:46:04+00:00",
+  "generated_at": "2027-01-01T19:47:35+00:00",
   "sources_total": 14,
-  "unchanged": 7,
-  "changed": 7,
+  "unchanged": 14,
+  "changed": 0,
   "baselines_created": 0,
   "fetch_suspect": 0,
   "fetch_failed": 0,
@@ -40,25 +40,18 @@
       "title": "Premium Food Group — Homepage / facts",
       "category": "company",
       "url": "https://premiumfoodgroup.de/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0009",
         "ZSI-C-0010",
         "ZSI-C-0011"
       ],
-      "previous_sha256": "e181a414bd1b268d53e0f6e1fbd350bc41759eb2ae1655ec724b2181685bd811",
+      "previous_sha256": "2bb3f52b0ae1474ec1aecbb16b8aba9679ffa52eb54cb92b95f0f110be65e205",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "2bb3f52b0ae1474ec1aecbb16b8aba9679ffa52eb54cb92b95f0f110be65e205",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -160,2 +160,2 @@",
-        " Datenschutzerklärung",
-        "-© Premium Food Group ApS & Co. KG 2026",
-        "+© Premium Food Group ApS & Co. KG 2027"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 7752
     },
     {
@@ -66,23 +59,16 @@
       "title": "Premium Food Group — Über uns",
       "category": "company",
       "url": "https://premiumfoodgroup.de/gruppe/ueber-uns/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0012"
       ],
-      "previous_sha256": "0f778bdc0ac14e660bc838fcc1e55a931ea3df5f1a087c426702586c59b037ab",
+      "previous_sha256": "34021049034309af2608cef803612d0160713db0c5c6ec8111487a2118f1fc99",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "34021049034309af2608cef803612d0160713db0c5c6ec8111487a2118f1fc99",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -114,2 +114,2 @@",
-        " Datenschutzerklärung",
-        "-© Premium Food Group ApS & Co. KG 2026",
-        "+© Premium Food Group ApS & Co. KG 2027"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 3312
     },
     {
@@ -90,23 +76,16 @@
       "title": "Premium Food Group — Holding rename announcement",
       "category": "company",
       "url": "https://premiumfoodgroup.de/toennies-holding-firmiert-ab-1-januar-2025-als-premium-food-group/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0013"
       ],
-      "previous_sha256": "850322218a3e2d87fdbe0b6e8812e8f401bec6e864d89ae7bb8a6420647bc66d",
+      "previous_sha256": "4410a96451f55a6db0f8c40b2b9c37925360a993ca8620b5796ee210e6e3814c",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "4410a96451f55a6db0f8c40b2b9c37925360a993ca8620b5796ee210e6e3814c",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -108,2 +108,2 @@",
-        " Datenschutzerklärung",
-        "-© Premium Food Group ApS & Co. KG 2026",
-        "+© Premium Food Group ApS & Co. KG 2027"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 5661
     },
     {
@@ -114,24 +93,17 @@
       "title": "Premium Food Group — History",
       "category": "company",
       "url": "https://premiumfoodgroup.de/en/group/history/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0004",
         "ZSI-C-0005"
       ],
-      "previous_sha256": "b19227b559b692208a259d28e1aa647a3090b2e2ca931ed0210aa196e0e3d9c8",
+      "previous_sha256": "d12aade068330cb97b3255d3dfb224f825b5ac6c75e5b8033b16a58fa26c733d",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "d12aade068330cb97b3255d3dfb224f825b5ac6c75e5b8033b16a58fa26c733d",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -134,2 +134,2 @@",
-        " Date Protection",
-        "-© Premium Food Group ApS & Co. KG 2026",
-        "+© Premium Food Group ApS & Co. KG 2027"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 7305
     },
     {
@@ -139,25 +111,17 @@
       "title": "Tönnies Livestock — Landwirtschaft im Dialog",
       "category": "company",
       "url": "https://toennies-livestock.de/landwirtschaft-im-dialog/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0001",
         "ZSI-C-0002"
       ],
-      "previous_sha256": "58059e2b1d696d72f5dcd39bc7cf11e6937ed4730e4e801ba20793828bea8afe",
+      "previous_sha256": "fc3ca2c69372f385c0949c9586ede2ced8df0c1d5e59e6d30736e5c40a41a9e0",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "fc3ca2c69372f385c0949c9586ede2ced8df0c1d5e59e6d30736e5c40a41a9e0",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -46,3 +46,3 @@",
-        " 14.11.-17.11.2028, Hannover",
-        "-© 2026 Tönnies Livestock",
-        "+© 2027 Tönnies Livestock",
-        " Allgemeine Geschäftsbedingungen"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 3499
     },
     {
@@ -165,25 +129,17 @@
       "title": "Tönnies Livestock — Über uns",
       "category": "company",
       "url": "https://toennies-livestock.de/ueber-uns/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0003",
         "ZSI-C-0014"
       ],
-      "previous_sha256": "3644e9f0e1e413eefba026492ab4616617b9ddd26f72c498f48a8753f583d58b",
+      "previous_sha256": "1ae832b777208fadb55b2159f01b1925e1e391138e8864f929a82b784727162d",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "1ae832b777208fadb55b2159f01b1925e1e391138e8864f929a82b784727162d",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -46,3 +46,3 @@",
-        " Tönnies Livestock integriert einen eigenen Fuhrpark in das Unternehmen, der den Full-Service von Tönnies Livestock für landwirtschaftliche Partner auf den Bereich Logistik ausweitet.",
-        "-© 2026 Tönnies Livestock",
-        "+© 2027 Tönnies Livestock",
-        " Allgemeine Geschäftsbedingungen"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 3782
     },
     {
@@ -191,7 +147,7 @@
       "title": "Bundestag Lobbyregister — PFG Central Services R000472 current",
       "category": "official_register",
       "url": "https://www.lobbyregister.bundestag.de/suche/R000472",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0006",
         "ZSI-C-0025"
@@ -209,7 +165,7 @@
       "title": "Bundestag Lobbyregister — PFG Central Services FY2024 version",
       "category": "official_register_historical",
       "url": "https://www.lobbyregister.bundestag.de/suche/R000472/72658",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0015"
       ],
@@ -226,24 +182,17 @@
       "title": "BfR — KontRed",
       "category": "public_research",
       "url": "https://www.bfr.bund.de/projekt/entwicklung-und-implementierung-technologischer-verfahren-zur-reduktion-von-mikrobiellen-kontaminanten-im-gefluegel-und-schweineschlachtprozess/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0007",
         "ZSI-C-0008"
       ],
-      "previous_sha256": "95c2da26c4f8c1bf81b1cfe74ab368a142e2b9a9f487f94cd920e1fb1a00e305",
+      "previous_sha256": "0b4e99e1e74fc36f2d29cbd49fc7d7dda586b4e063054f825e4f757645aeb182",
       "http_status": 200,
       "content_type": "text/html",
       "sha256": "0b4e99e1e74fc36f2d29cbd49fc7d7dda586b4e063054f825e4f757645aeb182",
-      "status": "changed",
-      "diff": [
-        "--- previous",
-        "+++ current",
-        "@@ -642,2 +642,2 @@",
-        " Copyright",
-        "-Bundesinstitut für Risikobewertung 2026",
-        "+Bundesinstitut für Risikobewertung 2027"
-      ],
+      "status": "unchanged",
+      "diff": [],
       "character_count": 16824
     },
     {
@@ -251,7 +200,7 @@
       "title": "Bundeskartellamt — Vion/Tönnies decision",
       "category": "authority",
       "url": "https://www.bundeskartellamt.de/SharedDocs/Meldung/DE/Pressemitteilungen/2025/06_12_2025_Vion_Toennies.html",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0016",
         "ZSI-C-0017"
@@ -269,7 +218,7 @@
       "title": "Westfleisch — Unternehmensgruppe",
       "category": "company",
       "url": "https://www.westfleisch.de/unternehmen/unternehmensgruppe/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0018",
         "ZSI-C-0019",
@@ -289,7 +238,7 @@
       "title": "PHW-Gruppe — Über uns",
       "category": "company",
       "url": "https://phw-gruppe.de/unternehmen/ueber-uns/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0022",
         "ZSI-C-0023"
@@ -307,7 +256,7 @@
       "title": "PHW-Gruppe — Geflügel / Vertragslandwirte",
       "category": "company",
       "url": "https://phw-gruppe.de/ernaehrungsmix-der-zukunft/gefluegel/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [
         "ZSI-C-0024"
       ],
@@ -324,7 +273,7 @@
       "title": "PHW-Gruppe — Tochterunternehmen / Integration",
       "category": "company",
       "url": "https://phw-gruppe.de/unternehmen/tochterunternehmen/",
-      "checked_at": "2027-01-01T06:46:04+00:00",
+      "checked_at": "2027-01-01T19:47:35+00:00",
       "claim_ids": [],
       "previous_sha256": "582b99ddc44b5da4a000c8a668cf831c664896bb568ff575b5568686d70291cc",
       "http_status": 200,
